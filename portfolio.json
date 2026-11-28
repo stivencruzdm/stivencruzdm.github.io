@@ -3,7 +3,9 @@
   "name": "Stiven Cruz",
   "sub": "Diseño Multimedial",
   "logo": "https://drive.google.com/file/d/17-zo4HASKRgnntGf4GcVzmxndrkVihrR/view?usp=drive_link",
-  "showName": true
+  "showName": true,
+  "imgMode": "fill",
+  "imgBg": ""
  },
  "hero": {
   "kicker": "Diseñador Multimedial - Diseño Gráfico y Animación",
@@ -65,7 +67,7 @@
   "phone": "+54 9 11 2244-3811",
   "whatsapp": "+5491122443811",
   "location": "Lanús Oeste, Buenos Aires, Argentina",
-  "linkedin": "https://www.linkedin.com/in/stivencruzdm/",
+  "linkedin": "",
   "site": ""
  },
  "modules": [
@@ -893,11 +895,11 @@
    "media": [
     {
      "url": "https://drive.google.com/file/d/1cPTn0arxzuvG-nckT-mZSt9OkZ6Q0w_l/view?usp=drive_link",
-     "type": ""
+     "type": "video"
     },
     {
      "url": "https://drive.google.com/file/d/1jkVIMNa2TXUg1Ov0bVsvbWoynL_BAsRm/view?usp=drive_link",
-     "type": "",
+     "type": "video",
      "on": true,
      "desc": "",
      "tags": "",
@@ -905,7 +907,7 @@
     },
     {
      "url": "https://drive.google.com/file/d/1r2FJm5I4ekHC1XLv0AmeLEWJbfIOJyRd/view?usp=drive_link",
-     "type": "",
+     "type": "video",
      "on": true,
      "desc": "",
      "tags": "",
@@ -913,7 +915,7 @@
     },
     {
      "url": "https://drive.google.com/file/d/1dcYezB0YF6FB3c9mGC6Cj6YQDCh5KYw6/view?usp=drive_link",
-     "type": "",
+     "type": "video",
      "on": true,
      "desc": "",
      "tags": "",
@@ -1151,7 +1153,7 @@
    "media": [
     {
      "url": "https://drive.google.com/file/d/1KsCGNyejF7xubk1XheXA3r4eGPLjnvHM/view?usp=drive_link",
-     "type": ""
+     "type": "video"
     },
     {
      "url": "https://drive.google.com/file/d/1lBvMwNt6XKVLCH2Whai0y7amRtqpBwIL/view?usp=drive_link",
@@ -1261,11 +1263,11 @@
    "media": [
     {
      "url": "https://drive.google.com/file/d/1WmVgD2wGQik6IygMuegYZHcIIMnuSiVP/view?usp=drive_link",
-     "type": ""
+     "type": "video"
     },
     {
      "url": "https://drive.google.com/file/d/1dKoD4YedmOtF2chhZJ0fQsrp1oyCzap6/view?usp=drive_link",
-     "type": "",
+     "type": "video",
      "on": true,
      "desc": "",
      "tags": "",
@@ -1273,7 +1275,7 @@
     },
     {
      "url": "https://drive.google.com/file/d/1AQJ-zvdKvWGy4LSFlLRJ1emzJk8jDKC_/view?usp=drive_link",
-     "type": "",
+     "type": "video",
      "on": true,
      "desc": "",
      "tags": "",
@@ -1281,7 +1283,7 @@
     },
     {
      "url": "https://drive.google.com/file/d/1AQJ-zvdKvWGy4LSFlLRJ1emzJk8jDKC_/view?usp=drive_link",
-     "type": "",
+     "type": "video",
      "on": true,
      "desc": "",
      "tags": "",
@@ -1289,7 +1291,7 @@
     },
     {
      "url": "https://drive.google.com/file/d/1QGBvvzq_zhRpvROVUkMlsVev5AnOUPFA/view?usp=drive_link",
-     "type": "",
+     "type": "video",
      "on": true,
      "desc": "",
      "tags": "",
@@ -1297,7 +1299,7 @@
     },
     {
      "url": "https://drive.google.com/file/d/1220pUaN_aQRpX7nN1vNpX-tGkWyWsVmz/view?usp=drive_link",
-     "type": "",
+     "type": "video",
      "on": true,
      "desc": "",
      "tags": "",
@@ -1400,11 +1402,11 @@
   }
  ],
  "share": {
-  "title": "Stiven Cruz · Diseño Multimedial",
-  "desc": "Más de 5 años creando campañas y comunicación digital para Mercado Libre, Mercado Pago y Mercado Crédito. Diseño, animo y adapto piezas para cada formato y canal",
-  "url": "https://stivencruzdm.github.io/",
+  "title": "",
+  "desc": "",
+  "url": "",
   "imgData": "",
-  "imgUrl": "https://drive.google.com/file/d/18IvLbA9w6Ak-njOyUqEXjuzdNDQDlfDO/view?usp=drive_link",
+  "imgUrl": "",
   "v": ""
  },
  "ai": {
